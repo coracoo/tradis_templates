@@ -5,14 +5,14 @@
   "id": 254,
   "sort_order": 69,
   "name": "flaresolverr",
-  "category": "工具",
+  "category": "Audio and Video Management",
   "description": "FlareSolverr 为需要浏览器挑战验证的网页请求提供代理接口，通常与订阅和索引工具配合使用。",
   "version": "",
   "logo": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@57e939e504eda0ea764098015da93aa666ad6f31/svg/flaresolverr.svg",
   "website": "https://github.com/FlareSolverr/FlareSolverr",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n    flaresolverr:\n        environment:\n            - LOG_LEVEL=info\n            - LOG_HTML=false\n            - CAPTCHA_SOLVER=none\n            - TZ=Europe/Berlin\n        expose:\n            - 8191\n        image: ghcr.io/flaresolverr/flaresolverr:latest\n        ports:\n            - 8191:8191/tcp\n        restart: unless-stopped\n",
+  "compose": "services:\n  flaresolverr:\n    environment:\n      - LOG_LEVEL=info\n      - LOG_HTML=false\n      - CAPTCHA_SOLVER=none\n      - TZ=Europe/Berlin\n    expose:\n      - 8191\n    image: ghcr.io/flaresolverr/flaresolverr:latest\n    ports:\n      - 8191:8191/tcp\n    restart: unless-stopped\n",
   "input_metadata": {
     "port:flaresolverr:8191/tcp": {
       "group": "basic"
@@ -33,8 +33,8 @@
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:4c19409871ae30ed4a3bfa80685700520b4efa87481948cd91f38992a64516f1",
-    "manifest_digest": "sha256:37c2d9dac068ac98f3c23cb0da0535e328c2e636a6c095f531f3372950d171ca",
+    "source_digest": "sha256:cb81dfee04f08802e4c9aebcc0531be4accf638450edda52395a13be1ee8e430",
+    "manifest_digest": "sha256:a42e997135285596eec49bfc788687d9efc0b685b6baf774341cc62476dfa6eb",
     "services": [
       "flaresolverr"
     ],
@@ -108,7 +108,7 @@
         "target_key": "CAPTCHA_SOLVER",
         "yaml_path": "services.flaresolverr.environment[2]",
         "line": 6,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:flaresolverr:LOG_HTML",
@@ -117,7 +117,7 @@
         "target_key": "LOG_HTML",
         "yaml_path": "services.flaresolverr.environment[1]",
         "line": 5,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:flaresolverr:LOG_LEVEL",
@@ -126,7 +126,7 @@
         "target_key": "LOG_LEVEL",
         "yaml_path": "services.flaresolverr.environment[0]",
         "line": 4,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:flaresolverr:TZ",
@@ -135,7 +135,7 @@
         "target_key": "TZ",
         "yaml_path": "services.flaresolverr.environment[3]",
         "line": 7,
-        "column": 15
+        "column": 9
       }
     ],
     "mappings": [
@@ -155,8 +155,8 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:4c19409871ae30ed4a3bfa80685700520b4efa87481948cd91f38992a64516f1",
-  "manifest_digest": "sha256:37c2d9dac068ac98f3c23cb0da0535e328c2e636a6c095f531f3372950d171ca",
+  "source_digest": "sha256:cb81dfee04f08802e4c9aebcc0531be4accf638450edda52395a13be1ee8e430",
+  "manifest_digest": "sha256:a42e997135285596eec49bfc788687d9efc0b685b6baf774341cc62476dfa6eb",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [

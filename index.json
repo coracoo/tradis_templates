@@ -1,7 +1,7 @@
 {
-  "note": "2026-11-22 10:00:21，更新项目5个",
+  "note": "2026-12-13 07:36:19，更新项目1个",
   "templates_note": "累计项目79个",
-  "generated_at": "2026-11-22T10:00:21+08:00",
+  "generated_at": "2026-12-13T07:36:19+08:00",
   "templates": [
     {
       "id": 1,
@@ -849,12 +849,12 @@
       "id": 254,
       "sort_order": 69,
       "name": "flaresolverr",
-      "category": "工具",
+      "category": "Audio and Video Management",
       "description": "FlareSolverr 为需要浏览器挑战验证的网页请求提供代理接口，通常与订阅和索引工具配合使用。",
       "version": "",
       "logo": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@57e939e504eda0ea764098015da93aa666ad6f31/svg/flaresolverr.svg",
       "website": "https://github.com/FlareSolverr/FlareSolverr",
-      "content_hash": "sha256:87cfcfbcbe3e5cf65b436b2bd03cba00c1f3baf022a5133b53e7bf5a13a14393",
+      "content_hash": "sha256:9b8fd31b213dc438ecece4500011494b035b35395178291be18822abcdf6c8da",
       "file": "templates/flaresolverr.json"
     },
     {
