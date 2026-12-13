@@ -5,14 +5,14 @@
   "id": 258,
   "sort_order": 72,
   "name": "posio",
-  "category": "工具",
+  "category": "Games and Control Servers",
   "description": "Posio 是多人地理竞猜游戏，玩家在地图上猜测城市的位置并比较得分。",
   "version": "",
   "logo": "https://raw.githubusercontent.com/abrenaut/posio/00262568749fa841994f4c7d6d9a8c75115955d7/game/static/game/images/marker-icon-blue.png",
   "website": "https://github.com/abrenaut/posio",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n    posio:\n        environment:\n            - POSIO_SETTINGS=/app/posio/config.py\n            - FLASK_APP=/app/posio/game_master.py\n        expose:\n            - 5000/tcp\n        image: l4rm4nd/posio:latest\n        ports:\n            - 5000:5000/tcp\n        restart: unless-stopped\n",
+  "compose": "services:\n  posio:\n    environment:\n      - POSIO_SETTINGS=/app/posio/config.py\n      - FLASK_APP=/app/posio/game_master.py\n    expose:\n      - 5000/tcp\n    image: l4rm4nd/posio:latest\n    ports:\n      - 5000:5000/tcp\n    restart: unless-stopped\n",
   "input_metadata": {
     "port:posio:5000/tcp": {
       "group": "basic"
@@ -27,8 +27,8 @@
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:a3e6697384715baa2ead51930181d9cd2da7dbe0a0b1a55ffe7805df496051b8",
-    "manifest_digest": "sha256:7632da6205eca0e2bfc969743dc95b23a70341698d69c88a1033fd115cb4f079",
+    "source_digest": "sha256:ce1e82512a22c640470812a9a152d0c741a1a60647f8ca19304940fdcd18f10c",
+    "manifest_digest": "sha256:a560a76c445a23f9de3e3e0f5c55e5f73661e1093e790edbc985c155ffa7c6fd",
     "services": [
       "posio"
     ],
@@ -78,7 +78,7 @@
         "target_key": "FLASK_APP",
         "yaml_path": "services.posio.environment[1]",
         "line": 5,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:posio:POSIO_SETTINGS",
@@ -87,7 +87,7 @@
         "target_key": "POSIO_SETTINGS",
         "yaml_path": "services.posio.environment[0]",
         "line": 4,
-        "column": 15
+        "column": 9
       }
     ],
     "mappings": [
@@ -107,8 +107,8 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:a3e6697384715baa2ead51930181d9cd2da7dbe0a0b1a55ffe7805df496051b8",
-  "manifest_digest": "sha256:7632da6205eca0e2bfc969743dc95b23a70341698d69c88a1033fd115cb4f079",
+  "source_digest": "sha256:ce1e82512a22c640470812a9a152d0c741a1a60647f8ca19304940fdcd18f10c",
+  "manifest_digest": "sha256:a560a76c445a23f9de3e3e0f5c55e5f73661e1093e790edbc985c155ffa7c6fd",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [
