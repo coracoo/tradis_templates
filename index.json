@@ -1,7 +1,7 @@
 {
-  "note": "2026-12-13 09:19:55，更新项目1个",
+  "note": "2026-12-13 10:03:16，更新项目1个",
   "templates_note": "累计项目79个",
-  "generated_at": "2026-12-13T09:19:55+08:00",
+  "generated_at": "2026-12-13T10:03:16+08:00",
   "templates": [
     {
       "id": 1,
@@ -879,12 +879,12 @@
       "id": 257,
       "sort_order": 71,
       "name": "pairdrop",
-      "category": "工具",
+      "category": "File Transfer \u0026 Synchronization",
       "description": "PairDrop 可在浏览器中发现同网设备，互传文件和文本，适合电脑与手机之间临时分享。",
       "version": "",
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@2053b70b283ffed5f2cc1424d1e17d9c554a846d/svg/pairdrop.svg",
       "website": "https://github.com/schlagmichdoch/PairDrop",
-      "content_hash": "sha256:19e63d1b983edf103c81b9688f3ed541c27aae67106c4fa1a21686a29508ccf1",
+      "content_hash": "sha256:d77a43e3a856a3f7c42acf91e0872b64651d3eb0bddedc330f3714fec8930ab5",
       "file": "templates/pairdrop.json"
     },
     {

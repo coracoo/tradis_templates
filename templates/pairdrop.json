@@ -5,14 +5,14 @@
   "id": 257,
   "sort_order": 71,
   "name": "pairdrop",
-  "category": "工具",
+  "category": "File Transfer \u0026 Synchronization",
   "description": "PairDrop 可在浏览器中发现同网设备，互传文件和文本，适合电脑与手机之间临时分享。",
   "version": "",
   "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@2053b70b283ffed5f2cc1424d1e17d9c554a846d/svg/pairdrop.svg",
   "website": "https://github.com/schlagmichdoch/PairDrop",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n    pairdrop:\n        environment:\n            - PUID=1000\n            - PGID=1000\n            - TZ=Europe/Berlin\n            - RATE_LIMIT=false\n            - WS_FALLBACK=false\n        expose:\n            - 3000\n        hostname: pairdrop\n        image: linuxserver/pairdrop:latest\n        ports:\n            - 3215:3000\n        restart: unless-stopped\n",
+  "compose": "services:\n  pairdrop:\n    environment:\n      - PUID=1000\n      - PGID=1000\n      - TZ=Europe/Berlin\n      - RATE_LIMIT=false\n      - WS_FALLBACK=false\n    expose:\n      - 3000\n    hostname: pairdrop\n    image: linuxserver/pairdrop:latest\n    ports:\n      - 3215:3000\n    restart: unless-stopped\n",
   "input_metadata": {
     "port:pairdrop:3000/tcp": {
       "group": "basic"
@@ -36,8 +36,8 @@
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:2a8a6d2e73743b7c51a4aaeb6d363f8b639b74098eea56b686ccbbfc82e2ddc1",
-    "manifest_digest": "sha256:6718508cf108a491bcecd48681daab530e3fa7214058f3f80094bfbaca2ed1b6",
+    "source_digest": "sha256:4ad8d38713c99359ab6c719bcbfc40a25a52d095a49b5ff5a8c31b288f1e4b40",
+    "manifest_digest": "sha256:5b11d1716d3601dce89acb8c4f4c770c08eb00fd7f2dcb84527c0aaf0333d96f",
     "services": [
       "pairdrop"
     ],
@@ -123,7 +123,7 @@
         "target_key": "PGID",
         "yaml_path": "services.pairdrop.environment[1]",
         "line": 5,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:pairdrop:PUID",
@@ -132,7 +132,7 @@
         "target_key": "PUID",
         "yaml_path": "services.pairdrop.environment[0]",
         "line": 4,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:pairdrop:RATE_LIMIT",
@@ -141,7 +141,7 @@
         "target_key": "RATE_LIMIT",
         "yaml_path": "services.pairdrop.environment[3]",
         "line": 7,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:pairdrop:TZ",
@@ -150,7 +150,7 @@
         "target_key": "TZ",
         "yaml_path": "services.pairdrop.environment[2]",
         "line": 6,
-        "column": 15
+        "column": 9
       },
       {
         "input_id": "service:pairdrop:WS_FALLBACK",
@@ -159,7 +159,7 @@
         "target_key": "WS_FALLBACK",
         "yaml_path": "services.pairdrop.environment[4]",
         "line": 8,
-        "column": 15
+        "column": 9
       }
     ],
     "mappings": [
@@ -179,8 +179,8 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:2a8a6d2e73743b7c51a4aaeb6d363f8b639b74098eea56b686ccbbfc82e2ddc1",
-  "manifest_digest": "sha256:6718508cf108a491bcecd48681daab530e3fa7214058f3f80094bfbaca2ed1b6",
+  "source_digest": "sha256:4ad8d38713c99359ab6c719bcbfc40a25a52d095a49b5ff5a8c31b288f1e4b40",
+  "manifest_digest": "sha256:5b11d1716d3601dce89acb8c4f4c770c08eb00fd7f2dcb84527c0aaf0333d96f",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [
