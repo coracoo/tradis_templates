@@ -5,14 +5,14 @@
   "id": 260,
   "sort_order": 73,
   "name": "transfer-zip",
-  "category": "工具",
+  "category": "File Transfer \u0026 Synchronization",
   "description": "Transfer.zip 提供浏览器文件传输。网页与信令服务建立连接后，文件通过 WebRTC 直接在设备之间传输。",
   "version": "",
   "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@2053b70b283ffed5f2cc1424d1e17d9c554a846d/svg/transfer-zip.svg",
   "website": "https://github.com/transferzip/transfer.zip-web",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n    signaling-server:\n        hostname: signaling-server\n        image: l4rm4nd/transferzip:signaling-server\n        restart: unless-stopped\n    web-server:\n        depends_on:\n            - signaling-server\n        expose:\n            - 80\n        hostname: web-server\n        image: l4rm4nd/transferzip:web-server\n        ports:\n            - 9001:80\n        restart: unless-stopped\n",
+  "compose": "services:\n  signaling-server:\n    hostname: signaling-server\n    image: l4rm4nd/transferzip:signaling-server\n    restart: unless-stopped\n  web-server:\n    depends_on:\n      - signaling-server\n    expose:\n      - 80\n    hostname: web-server\n    image: l4rm4nd/transferzip:web-server\n    ports:\n      - 9001:80\n    restart: unless-stopped\n",
   "input_metadata": {
     "port:web-server:80/tcp": {
       "group": "basic"
@@ -21,8 +21,8 @@
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:a554c28bfe7d0175066f2914a75aa3c6f842c30824729f0bade0a1f9eabfe331",
-    "manifest_digest": "sha256:10b840669d2f41d300f1c5076caae99dc2ba2c5483d0b8534e47688c0553af8f",
+    "source_digest": "sha256:39f70013e968f82b77565692430503150c6ffd055df1e229dfc6ba2bc7d8722f",
+    "manifest_digest": "sha256:8234fb844a43589ee9e8f20b078473e25ef87c88ee0b3c8e096b40b91c89baff",
     "services": [
       "signaling-server",
       "web-server"
@@ -59,8 +59,8 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:a554c28bfe7d0175066f2914a75aa3c6f842c30824729f0bade0a1f9eabfe331",
-  "manifest_digest": "sha256:10b840669d2f41d300f1c5076caae99dc2ba2c5483d0b8534e47688c0553af8f",
+  "source_digest": "sha256:39f70013e968f82b77565692430503150c6ffd055df1e229dfc6ba2bc7d8722f",
+  "manifest_digest": "sha256:8234fb844a43589ee9e8f20b078473e25ef87c88ee0b3c8e096b40b91c89baff",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [

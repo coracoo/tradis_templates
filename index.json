@@ -1,7 +1,7 @@
 {
-  "note": "2026-12-13 12:19:13，更新项目1个",
+  "note": "2026-12-13 19:36:46，更新项目1个",
   "templates_note": "累计项目79个",
-  "generated_at": "2026-12-13T12:19:13+08:00",
+  "generated_at": "2026-12-13T19:36:46+08:00",
   "templates": [
     {
       "id": 1,
@@ -909,12 +909,12 @@
       "id": 260,
       "sort_order": 73,
       "name": "transfer-zip",
-      "category": "工具",
+      "category": "File Transfer \u0026 Synchronization",
       "description": "Transfer.zip 提供浏览器文件传输。网页与信令服务建立连接后，文件通过 WebRTC 直接在设备之间传输。",
       "version": "",
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@2053b70b283ffed5f2cc1424d1e17d9c554a846d/svg/transfer-zip.svg",
       "website": "https://github.com/transferzip/transfer.zip-web",
-      "content_hash": "sha256:0131905995ee3e38d3b53380cb79174cdf27c9511c95ae9f73f18951cfd9ab71",
+      "content_hash": "sha256:a92e9c8ed8ccbddf801dac0bb85b827d612575c40a3388e4d1ff8009b8eec1ac",
       "file": "templates/transfer-zip.json"
     },
     {
