@@ -12,15 +12,9 @@
   "website": "https://github.com/zeroclaw-labs/zeroclaw",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n  zeroclaw:\n    deploy:\n      resources:\n        limits:\n          cpus: '2'\n          memory: 512M\n        reservations:\n          cpus: '0.5'\n          memory: 32M\n    environment:\n      ZEROCLAW_providers__models__openrouter__default__api_key: ${OPENROUTER_API_KEY:?OPENROUTER_API_KEY is required}\n      ZEROCLAW_gateway__host: 0.0.0.0\n      ZEROCLAW_gateway__allow_public_bind: 'true'\n      ZEROCLAW_gateway__port: '42617'\n    healthcheck:\n      interval: 60s\n      retries: 3\n      start_period: 10s\n      test:\n        - CMD\n        - zeroclaw\n        - status\n        - --format=exit-code\n      timeout: 10s\n    image: ghcr.io/zeroclaw-labs/zeroclaw:latest\n    ports:\n      - 42617:42617\n    restart: unless-stopped\n    volumes:\n      - ./zeroclaw-data:/zeroclaw-data\n",
+  "compose": "services:\n  zeroclaw:\n    deploy:\n      resources:\n        limits:\n          cpus: \"2\"\n          memory: 512M\n        reservations:\n          cpus: \"0.5\"\n          memory: 32M\n    environment:\n      - ZEROCLAW_providers__models__openrouter__default__api_key=\n      - ZEROCLAW_gateway__host=0.0.0.0\n      - ZEROCLAW_gateway__allow_public_bind=true\n      - ZEROCLAW_gateway__port=42617\n    healthcheck:\n      interval: 60s\n      retries: 3\n      start_period: 10s\n      test:\n        - CMD\n        - zeroclaw\n        - status\n        - --format=exit-code\n      timeout: 10s\n    image: ghcr.io/zeroclaw-labs/zeroclaw:latest\n    ports:\n      - 42617:42617\n    restart: unless-stopped\n    volumes:\n      - zeroclaw-data:/zeroclaw-data\nvolumes:\n  zeroclaw-data: null\n",
   "input_metadata": {
-    "bind:zeroclaw:/zeroclaw-data": {
-      "group": "basic"
-    },
     "port:zeroclaw:42617/tcp": {
-      "group": "basic"
-    },
-    "project:OPENROUTER_API_KEY": {
       "group": "basic"
     },
     "service:zeroclaw:ZEROCLAW_gateway__allow_public_bind": {
@@ -31,29 +25,20 @@
     },
     "service:zeroclaw:ZEROCLAW_gateway__port": {
       "group": "advanced"
+    },
+    "service:zeroclaw:ZEROCLAW_providers__models__openrouter__default__api_key": {
+      "group": "advanced"
     }
   },
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:b6a64a70706c8555c02dd19de31c2236a1c4385a985cc6dbbe43f0692984eb58",
-    "manifest_digest": "sha256:3f8f120d7afa2b1caf73202503150e409718e87a591ccd106c313899708429b4",
+    "source_digest": "sha256:40653fb12ae6ac8e12bb397d8008481e164ad03aaac531ef0a8a3bcdb0db6a3b",
+    "manifest_digest": "sha256:4d9a946ff30dc7856fc3bc541c223d894e4f426eca9f4c167efa329a3cea5f2c",
     "services": [
       "zeroclaw"
     ],
     "inputs": [
-      {
-        "id": "bind:zeroclaw:/zeroclaw-data",
-        "key": "./zeroclaw-data",
-        "kind": "bind",
-        "scope": "service",
-        "default_value": "./zeroclaw-data",
-        "required": false,
-        "sensitive": false,
-        "presentation": {
-          "group": "basic"
-        }
-      },
       {
         "id": "port:zeroclaw:42617/tcp",
         "key": "42617",
@@ -62,18 +47,6 @@
         "default_value": "42617",
         "required": false,
         "sensitive": false,
-        "presentation": {
-          "group": "basic"
-        }
-      },
-      {
-        "id": "project:OPENROUTER_API_KEY",
-        "key": "OPENROUTER_API_KEY",
-        "kind": "env",
-        "scope": "project",
-        "file": ".env",
-        "required": true,
-        "sensitive": true,
         "presentation": {
           "group": "basic"
         }
@@ -113,57 +86,58 @@
         "presentation": {
           "group": "advanced"
         }
+      },
+      {
+        "id": "service:zeroclaw:ZEROCLAW_providers__models__openrouter__default__api_key",
+        "key": "ZEROCLAW_providers__models__openrouter__default__api_key",
+        "kind": "env",
+        "scope": "service",
+        "required": false,
+        "sensitive": true,
+        "presentation": {
+          "group": "advanced"
+        }
       }
     ],
     "bindings": [
-      {
-        "input_id": "project:OPENROUTER_API_KEY",
-        "service": "zeroclaw",
-        "target_kind": "interpolation",
-        "target_key": "ZEROCLAW_providers__models__openrouter__default__api_key",
-        "expression": "${OPENROUTER_API_KEY:?OPENROUTER_API_KEY is required}",
-        "yaml_path": "services.zeroclaw.environment.ZEROCLAW_providers__models__openrouter__default__api_key",
-        "line": 12,
-        "column": 65
-      },
       {
         "input_id": "service:zeroclaw:ZEROCLAW_gateway__allow_public_bind",
         "service": "zeroclaw",
         "target_kind": "environment",
         "target_key": "ZEROCLAW_gateway__allow_public_bind",
-        "yaml_path": "services.zeroclaw.environment.ZEROCLAW_gateway__allow_public_bind",
+        "yaml_path": "services.zeroclaw.environment[2]",
         "line": 14,
-        "column": 44
+        "column": 9
       },
       {
         "input_id": "service:zeroclaw:ZEROCLAW_gateway__host",
         "service": "zeroclaw",
         "target_kind": "environment",
         "target_key": "ZEROCLAW_gateway__host",
-        "yaml_path": "services.zeroclaw.environment.ZEROCLAW_gateway__host",
+        "yaml_path": "services.zeroclaw.environment[1]",
         "line": 13,
-        "column": 31
+        "column": 9
       },
       {
         "input_id": "service:zeroclaw:ZEROCLAW_gateway__port",
         "service": "zeroclaw",
         "target_kind": "environment",
         "target_key": "ZEROCLAW_gateway__port",
-        "yaml_path": "services.zeroclaw.environment.ZEROCLAW_gateway__port",
+        "yaml_path": "services.zeroclaw.environment[3]",
         "line": 15,
-        "column": 31
+        "column": 9
+      },
+      {
+        "input_id": "service:zeroclaw:ZEROCLAW_providers__models__openrouter__default__api_key",
+        "service": "zeroclaw",
+        "target_kind": "environment",
+        "target_key": "ZEROCLAW_providers__models__openrouter__default__api_key",
+        "yaml_path": "services.zeroclaw.environment[0]",
+        "line": 12,
+        "column": 9
       }
     ],
     "mappings": [
-      {
-        "id": "bind:zeroclaw:/zeroclaw-data",
-        "kind": "bind",
-        "service": "zeroclaw",
-        "source": "./zeroclaw-data",
-        "target": "/zeroclaw-data",
-        "editable": true,
-        "yaml_path": "services.zeroclaw.volumes[0]"
-      },
       {
         "id": "port:zeroclaw:42617/tcp",
         "kind": "port",
@@ -173,6 +147,15 @@
         "protocol": "tcp",
         "editable": true,
         "yaml_path": "services.zeroclaw.ports[0]"
+      },
+      {
+        "id": "volume:zeroclaw:/zeroclaw-data",
+        "kind": "volume",
+        "service": "zeroclaw",
+        "source": "zeroclaw-data",
+        "target": "/zeroclaw-data",
+        "editable": false,
+        "yaml_path": "services.zeroclaw.volumes[0]"
       }
     ],
     "fixed_values": [],
@@ -180,22 +163,11 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:b6a64a70706c8555c02dd19de31c2236a1c4385a985cc6dbbe43f0692984eb58",
-  "manifest_digest": "sha256:3f8f120d7afa2b1caf73202503150e409718e87a591ccd106c313899708429b4",
+  "source_digest": "sha256:40653fb12ae6ac8e12bb397d8008481e164ad03aaac531ef0a8a3bcdb0db6a3b",
+  "manifest_digest": "sha256:4d9a946ff30dc7856fc3bc541c223d894e4f426eca9f4c167efa329a3cea5f2c",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [
-    {
-      "inputId": "bind:zeroclaw:/zeroclaw-data",
-      "name": "./zeroclaw-data",
-      "label": "./zeroclaw-data",
-      "description": "",
-      "type": "path",
-      "default": "./zeroclaw-data",
-      "category": "basic",
-      "serviceName": "zeroclaw",
-      "paramType": "path"
-    },
     {
       "inputId": "port:zeroclaw:42617/tcp",
       "name": "42617",
@@ -206,18 +178,6 @@
       "category": "basic",
       "serviceName": "zeroclaw",
       "paramType": "port"
-    },
-    {
-      "inputId": "project:OPENROUTER_API_KEY",
-      "name": "OPENROUTER_API_KEY",
-      "label": "OPENROUTER_API_KEY",
-      "description": "",
-      "type": "password",
-      "default": "",
-      "category": "basic",
-      "serviceName": "Global",
-      "paramType": "env",
-      "envFile": ".env"
     },
     {
       "inputId": "service:zeroclaw:ZEROCLAW_gateway__allow_public_bind",
@@ -248,6 +208,17 @@
       "description": "",
       "type": "string",
       "default": "42617",
+      "category": "advanced",
+      "serviceName": "zeroclaw",
+      "paramType": "env"
+    },
+    {
+      "inputId": "service:zeroclaw:ZEROCLAW_providers__models__openrouter__default__api_key",
+      "name": "ZEROCLAW_providers__models__openrouter__default__api_key",
+      "label": "ZEROCLAW_providers__models__openrouter__default__api_key",
+      "description": "",
+      "type": "password",
+      "default": "",
       "category": "advanced",
       "serviceName": "zeroclaw",
       "paramType": "env"

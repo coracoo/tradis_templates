@@ -1,7 +1,7 @@
 {
-  "note": "2026-12-14 03:52:25，更新项目1个",
+  "note": "2026-12-14 03:58:01，更新项目1个",
   "templates_note": "累计项目79个",
-  "generated_at": "2026-12-14T03:52:25+08:00",
+  "generated_at": "2026-12-14T03:58:01+08:00",
   "templates": [
     {
       "id": 1,
@@ -1004,7 +1004,7 @@
       "version": "",
       "logo": "https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/10b8af3b048754ca8a31c8136555de77cce953f3/apps/tauri/icons/128x128.png",
       "website": "https://github.com/zeroclaw-labs/zeroclaw",
-      "content_hash": "sha256:10f6f292d022b8909b9a3c391517f156a4f8b5a98cd286c78133e70b05bfccb7",
+      "content_hash": "sha256:496349899057a317bfc6f8da7801b84ad15150a62a3cb9a0ff322b2662962850",
       "file": "templates/zeroclaw.json"
     }
   ]
