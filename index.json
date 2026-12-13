@@ -1,7 +1,7 @@
 {
-  "note": "2026-12-13 07:36:19，更新项目1个",
+  "note": "2026-12-13 09:19:55，更新项目1个",
   "templates_note": "累计项目79个",
-  "generated_at": "2026-12-13T07:36:19+08:00",
+  "generated_at": "2026-12-13T09:19:55+08:00",
   "templates": [
     {
       "id": 1,
@@ -864,12 +864,12 @@
       "id": 255,
       "sort_order": 70,
       "name": "monkeytype",
-      "category": "工具",
+      "category": "Games and Control Servers",
       "description": "Monkeytype 是打字练习应用，可进行速度与准确率测试。这个模板提供独立的网页前端。",
       "version": "",
       "logo": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@57e939e504eda0ea764098015da93aa666ad6f31/svg/monkeytype.svg",
       "website": "https://github.com/monkeytypegame/monkeytype",
-      "content_hash": "sha256:64a454259e61ac5742f04ea8f6de055d6f01236f3aa0d05758d296d08aef682d",
+      "content_hash": "sha256:1b00e910285a9206ef9a0d3d6a84c02647173eb43b1e6ab3579ca776601f7d0f",
       "file": "templates/monkeytype.json"
     },
     {

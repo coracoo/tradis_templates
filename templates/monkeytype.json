@@ -5,14 +5,14 @@
   "id": 255,
   "sort_order": 70,
   "name": "monkeytype",
-  "category": "工具",
+  "category": "Games and Control Servers",
   "description": "Monkeytype 是打字练习应用，可进行速度与准确率测试。这个模板提供独立的网页前端。",
   "version": "",
   "logo": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@57e939e504eda0ea764098015da93aa666ad6f31/svg/monkeytype.svg",
   "website": "https://github.com/monkeytypegame/monkeytype",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n    monkeytype:\n        expose:\n            - 5000\n        hostname: monkeytype\n        image: themythologist/monkeytype:frontend-latest\n        ports:\n            - 5000:5000/tcp\n        restart: unless-stopped\n",
+  "compose": "services:\n  monkeytype:\n    expose:\n      - 5000\n    hostname: monkeytype\n    image: themythologist/monkeytype:frontend-latest\n    ports:\n      - 5000:5000/tcp\n    restart: unless-stopped\n",
   "input_metadata": {
     "port:monkeytype:5000/tcp": {
       "group": "basic"
@@ -21,8 +21,8 @@
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:5fafaef39a2ef27e47aed0bf526e20bf67117d7e4386827ffa75a5de78de6164",
-    "manifest_digest": "sha256:3a53d023d9a54c7f49b81da902204d869cfc74adb45c86e4bc1a035227f6e651",
+    "source_digest": "sha256:754d2c508fd205d484e0a877aad99c72387894f6f510c1ed913e3299618ae499",
+    "manifest_digest": "sha256:7138cc5bb3f27a7764146d383c2b3903e30806b318ed9be29bf143a1590468c1",
     "services": [
       "monkeytype"
     ],
@@ -58,8 +58,8 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:5fafaef39a2ef27e47aed0bf526e20bf67117d7e4386827ffa75a5de78de6164",
-  "manifest_digest": "sha256:3a53d023d9a54c7f49b81da902204d869cfc74adb45c86e4bc1a035227f6e651",
+  "source_digest": "sha256:754d2c508fd205d484e0a877aad99c72387894f6f510c1ed913e3299618ae499",
+  "manifest_digest": "sha256:7138cc5bb3f27a7764146d383c2b3903e30806b318ed9be29bf143a1590468c1",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [
