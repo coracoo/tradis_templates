@@ -12,17 +12,8 @@
   "website": "https://github.com/agentscope-ai/qwenpaw",
   "tutorial": "",
   "dotenv": "",
-  "compose": "services:\n  qwenpaw:\n    image: agentscope/qwenpaw:latest\n    init: true\n    ports:\n      - 8088:8088\n    restart: always\n    volumes:\n      - ./qwenpaw-data:/app/working\n      - ./qwenpaw-secrets:/app/working.secret\n      - ./qwenpaw-backups:/app/working.backups\n",
+  "compose": "services:\n  qwenpaw:\n    image: agentscope/qwenpaw:latest\n    init: true\n    ports:\n      - 8088:8088\n    restart: always\n    volumes:\n      - qwenpaw-data:/app/working\n      - qwenpaw-secrets:/app/working.secret\n      - qwenpaw-backups:/app/working.backups\nvolumes:\n  qwenpaw-backups: {}\n  qwenpaw-data: {}\n  qwenpaw-secrets: {}\n",
   "input_metadata": {
-    "bind:qwenpaw:/app/working": {
-      "group": "basic"
-    },
-    "bind:qwenpaw:/app/working.backups": {
-      "group": "basic"
-    },
-    "bind:qwenpaw:/app/working.secret": {
-      "group": "basic"
-    },
     "port:qwenpaw:8088/tcp": {
       "group": "basic"
     }
@@ -30,48 +21,12 @@
   "manifest": {
     "manifest_version": 1,
     "compiler_version": "1.0.2",
-    "source_digest": "sha256:91f1615f21cc0952d8676d27401b85425da7b5efe0d337bee6d0552dcd2b28dc",
-    "manifest_digest": "sha256:3d9d61bcc0beae99e9bdd773cfecbce8a8bf403138bbdc58dcb6a4af0f9d6479",
+    "source_digest": "sha256:e0243d1942299bbb2a4516bc16ab3f8f47846027109d30b1e1ae474bb30d9591",
+    "manifest_digest": "sha256:39aa319f22f6d08a69e338fc8a8303a89d8da44da905c0e2fa2e1711c6a40f32",
     "services": [
       "qwenpaw"
     ],
     "inputs": [
-      {
-        "id": "bind:qwenpaw:/app/working",
-        "key": "./qwenpaw-data",
-        "kind": "bind",
-        "scope": "service",
-        "default_value": "./qwenpaw-data",
-        "required": false,
-        "sensitive": false,
-        "presentation": {
-          "group": "basic"
-        }
-      },
-      {
-        "id": "bind:qwenpaw:/app/working.backups",
-        "key": "./qwenpaw-backups",
-        "kind": "bind",
-        "scope": "service",
-        "default_value": "./qwenpaw-backups",
-        "required": false,
-        "sensitive": false,
-        "presentation": {
-          "group": "basic"
-        }
-      },
-      {
-        "id": "bind:qwenpaw:/app/working.secret",
-        "key": "./qwenpaw-secrets",
-        "kind": "bind",
-        "scope": "service",
-        "default_value": "./qwenpaw-secrets",
-        "required": false,
-        "sensitive": false,
-        "presentation": {
-          "group": "basic"
-        }
-      },
       {
         "id": "port:qwenpaw:8088/tcp",
         "key": "8088",
@@ -88,35 +43,6 @@
     "bindings": [],
     "mappings": [
       {
-        "id": "bind:qwenpaw:/app/working",
-        "kind": "bind",
-        "service": "qwenpaw",
-        "source": "./qwenpaw-data",
-        "target": "/app/working",
-        "editable": true,
-        "yaml_path": "services.qwenpaw.volumes[0]"
-      },
-      {
-        "id": "bind:qwenpaw:/app/working.backups",
-        "kind": "bind",
-        "service": "qwenpaw",
-        "source": "./qwenpaw-backups",
-        "target": "/app/working.backups",
-        "editable": true,
-        "yaml_path": "services.qwenpaw.volumes[2]",
-        "sequence_index": 2
-      },
-      {
-        "id": "bind:qwenpaw:/app/working.secret",
-        "kind": "bind",
-        "service": "qwenpaw",
-        "source": "./qwenpaw-secrets",
-        "target": "/app/working.secret",
-        "editable": true,
-        "yaml_path": "services.qwenpaw.volumes[1]",
-        "sequence_index": 1
-      },
-      {
         "id": "port:qwenpaw:8088/tcp",
         "kind": "port",
         "service": "qwenpaw",
@@ -125,6 +51,35 @@
         "protocol": "tcp",
         "editable": true,
         "yaml_path": "services.qwenpaw.ports[0]"
+      },
+      {
+        "id": "volume:qwenpaw:/app/working",
+        "kind": "volume",
+        "service": "qwenpaw",
+        "source": "qwenpaw-data",
+        "target": "/app/working",
+        "editable": false,
+        "yaml_path": "services.qwenpaw.volumes[0]"
+      },
+      {
+        "id": "volume:qwenpaw:/app/working.backups",
+        "kind": "volume",
+        "service": "qwenpaw",
+        "source": "qwenpaw-backups",
+        "target": "/app/working.backups",
+        "editable": false,
+        "yaml_path": "services.qwenpaw.volumes[2]",
+        "sequence_index": 2
+      },
+      {
+        "id": "volume:qwenpaw:/app/working.secret",
+        "kind": "volume",
+        "service": "qwenpaw",
+        "source": "qwenpaw-secrets",
+        "target": "/app/working.secret",
+        "editable": false,
+        "yaml_path": "services.qwenpaw.volumes[1]",
+        "sequence_index": 1
       }
     ],
     "fixed_values": [],
@@ -132,44 +87,11 @@
     "diagnostics": [],
     "complete": true
   },
-  "source_digest": "sha256:91f1615f21cc0952d8676d27401b85425da7b5efe0d337bee6d0552dcd2b28dc",
-  "manifest_digest": "sha256:3d9d61bcc0beae99e9bdd773cfecbce8a8bf403138bbdc58dcb6a4af0f9d6479",
+  "source_digest": "sha256:e0243d1942299bbb2a4516bc16ab3f8f47846027109d30b1e1ae474bb30d9591",
+  "manifest_digest": "sha256:39aa319f22f6d08a69e338fc8a8303a89d8da44da905c0e2fa2e1711c6a40f32",
   "compiler_version": "1.0.2",
   "screenshots": [],
   "schema": [
-    {
-      "inputId": "bind:qwenpaw:/app/working",
-      "name": "./qwenpaw-data",
-      "label": "./qwenpaw-data",
-      "description": "",
-      "type": "path",
-      "default": "./qwenpaw-data",
-      "category": "basic",
-      "serviceName": "qwenpaw",
-      "paramType": "path"
-    },
-    {
-      "inputId": "bind:qwenpaw:/app/working.backups",
-      "name": "./qwenpaw-backups",
-      "label": "./qwenpaw-backups",
-      "description": "",
-      "type": "path",
-      "default": "./qwenpaw-backups",
-      "category": "basic",
-      "serviceName": "qwenpaw",
-      "paramType": "path"
-    },
-    {
-      "inputId": "bind:qwenpaw:/app/working.secret",
-      "name": "./qwenpaw-secrets",
-      "label": "./qwenpaw-secrets",
-      "description": "",
-      "type": "path",
-      "default": "./qwenpaw-secrets",
-      "category": "basic",
-      "serviceName": "qwenpaw",
-      "paramType": "path"
-    },
     {
       "inputId": "port:qwenpaw:8088/tcp",
       "name": "8088",

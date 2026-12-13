@@ -1,7 +1,7 @@
 {
-  "note": "2026-12-13 19:36:46，更新项目1个",
+  "note": "2026-12-14 03:52:25，更新项目1个",
   "templates_note": "累计项目79个",
-  "generated_at": "2026-12-13T19:36:46+08:00",
+  "generated_at": "2026-12-14T03:52:25+08:00",
   "templates": [
     {
       "id": 1,
@@ -989,7 +989,7 @@
       "version": "",
       "logo": "https://raw.githubusercontent.com/agentscope-ai/qwenpaw/b02e17b8cf3fdde484f33c6981321280a0417232/console/src-tauri/icons/icon.png",
       "website": "https://github.com/agentscope-ai/qwenpaw",
-      "content_hash": "sha256:6a4bf301a62514905861d7fea3a48accb44fa70478bf2912fbfdf6268bb5f511",
+      "content_hash": "sha256:4c1229e475cbfe703a4d1b1d9630159fb2aaf0364a926cf0d5e0022b89c76f09",
       "file": "templates/qwenpaw.json"
     },
     {
