@@ -5,7 +5,7 @@
   "id": 271,
   "sort_order": 79,
   "name": "zeroclaw",
-  "category": "🤖 AI",
+  "category": "ai",
   "description": "ZeroClaw 是轻量级自托管 AI 助理，可配置模型供应商、工具和网关。",
   "version": "",
   "logo": "https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/10b8af3b048754ca8a31c8136555de77cce953f3/apps/tauri/icons/128x128.png",
