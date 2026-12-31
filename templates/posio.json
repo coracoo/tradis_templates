@@ -5,7 +5,7 @@
   "id": 258,
   "sort_order": 72,
   "name": "posio",
-  "category": "Games and Control Servers",
+  "category": "game",
   "description": "Posio 是多人地理竞猜游戏，玩家在地图上猜测城市的位置并比较得分。",
   "version": "",
   "logo": "https://raw.githubusercontent.com/abrenaut/posio/00262568749fa841994f4c7d6d9a8c75115955d7/game/static/game/images/marker-icon-blue.png",
