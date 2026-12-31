@@ -5,7 +5,7 @@
   "id": 255,
   "sort_order": 70,
   "name": "monkeytype",
-  "category": "Games and Control Servers",
+  "category": "game",
   "description": "Monkeytype 是打字练习应用，可进行速度与准确率测试。这个模板提供独立的网页前端。",
   "version": "",
   "logo": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@57e939e504eda0ea764098015da93aa666ad6f31/svg/monkeytype.svg",
