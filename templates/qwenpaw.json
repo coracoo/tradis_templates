@@ -5,7 +5,7 @@
   "id": 270,
   "sort_order": 78,
   "name": "qwenpaw",
-  "category": "🤖 AI",
+  "category": "ai",
   "description": "QwenPaw 是可自托管的个人 AI 助理，支持连接模型与聊天渠道并扩展任务能力。",
   "version": "",
   "logo": "https://raw.githubusercontent.com/agentscope-ai/qwenpaw/b02e17b8cf3fdde484f33c6981321280a0417232/console/src-tauri/icons/icon.png",
